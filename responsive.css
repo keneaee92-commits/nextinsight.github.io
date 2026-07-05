@@ -1,0 +1,535 @@
+/* ============================================
+   NEXT INSIGHT - RESPONSIVE STYLESHEET
+   Mobile First Approach
+   ============================================ */
+
+/* ============================================
+   1. MOBILE (< 768px)
+   ============================================ */
+
+@media (max-width: 767px) {
+  /* Typography */
+  h1 {
+    font-size: var(--font-size-3xl);
+  }
+
+  h2 {
+    font-size: var(--font-size-2xl);
+  }
+
+  h3 {
+    font-size: var(--font-size-xl);
+  }
+
+  /* Container */
+  .container,
+  .container-lg {
+    padding: 0 var(--spacing-md);
+  }
+
+  /* Section */
+  .section {
+    padding: var(--spacing-2xl) 0;
+  }
+
+  /* Navbar */
+  .navbar-container {
+    padding: var(--spacing-md);
+  }
+
+  .navbar-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    background-color: var(--color-white);
+    padding: var(--spacing-lg);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  body.dark-mode .navbar-menu {
+    background-color: #0F172A;
+    border-bottom-color: var(--color-dark-border);
+  }
+
+  .navbar-menu.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .navbar-actions {
+    gap: var(--spacing-md);
+  }
+
+  .search-box {
+    display: none;
+  }
+
+  .search-box.mobile-visible {
+    display: flex;
+    width: 100%;
+    margin-bottom: var(--spacing-md);
+  }
+
+  /* Hero */
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-xl);
+  }
+
+  .hero-content h1 {
+    font-size: var(--font-size-3xl);
+  }
+
+  .hero-content p {
+    font-size: var(--font-size-base);
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .hero-image {
+    max-height: 300px;
+  }
+
+  /* Grid */
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  /* Articles Grid */
+  .articles-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* News Grid */
+  .news-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Categories Grid */
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Slider */
+  .slider-item {
+    flex-direction: column;
+    padding: var(--spacing-xl);
+    gap: var(--spacing-lg);
+  }
+
+  .slider-content {
+    text-align: center;
+  }
+
+  /* Newsletter */
+  .newsletter {
+    padding: var(--spacing-2xl) var(--spacing-md);
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-form input,
+  .newsletter-form button {
+    width: 100%;
+  }
+
+  /* Footer */
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* Back to Top */
+  .back-to-top {
+    width: 45px;
+    height: 45px;
+    bottom: var(--spacing-lg);
+    right: var(--spacing-lg);
+    font-size: var(--font-size-lg);
+  }
+
+  /* Buttons */
+  .btn {
+    padding: var(--spacing-md) var(--spacing-lg);
+    font-size: var(--font-size-sm);
+  }
+
+  .btn-lg {
+    padding: var(--spacing-lg) var(--spacing-xl);
+    font-size: var(--font-size-base);
+  }
+
+  /* Cards */
+  .card {
+    padding: var(--spacing-lg);
+  }
+
+  /* Article Meta */
+  .article-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-md);
+  }
+
+  /* Spacing */
+  .mt-sm { margin-top: var(--spacing-xs); }
+  .mt-md { margin-top: var(--spacing-sm); }
+  .mt-lg { margin-top: var(--spacing-md); }
+  .mt-xl { margin-top: var(--spacing-lg); }
+
+  .mb-sm { margin-bottom: var(--spacing-xs); }
+  .mb-md { margin-bottom: var(--spacing-sm); }
+  .mb-lg { margin-bottom: var(--spacing-md); }
+  .mb-xl { margin-bottom: var(--spacing-lg); }
+
+  /* Flex */
+  .flex-between {
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+
+  /* Text */
+  .text-sm {
+    font-size: var(--font-size-xs);
+  }
+
+  /* Hide on mobile */
+  .hide-mobile {
+    display: none;
+  }
+
+  /* Show on mobile */
+  .show-mobile {
+    display: block;
+  }
+}
+
+/* ============================================
+   2. TABLET (768px - 1023px)
+   ============================================ */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  /* Typography */
+  h1 {
+    font-size: var(--font-size-4xl);
+  }
+
+  h2 {
+    font-size: var(--font-size-3xl);
+  }
+
+  /* Hero */
+  .hero-content h1 {
+    font-size: var(--font-size-4xl);
+  }
+
+  /* Grid */
+  .grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Articles Grid */
+  .articles-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* News Grid */
+  .news-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Categories Grid */
+  .categories-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Footer */
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Navbar */
+  .navbar-menu {
+    gap: var(--spacing-lg);
+  }
+
+  .search-box {
+    display: flex;
+  }
+
+  .hamburger {
+    display: none;
+  }
+
+  /* Newsletter Form */
+  .newsletter-form {
+    flex-direction: row;
+  }
+
+  .newsletter-form input {
+    flex: 1;
+  }
+
+  /* Hide on tablet */
+  .hide-tablet {
+    display: none;
+  }
+
+  /* Show on tablet */
+  .show-tablet {
+    display: block;
+  }
+}
+
+/* ============================================
+   3. DESKTOP (1024px+)
+   ============================================ */
+
+@media (min-width: 1024px) {
+  /* Grid */
+  .grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* Articles Grid */
+  .articles-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* News Grid */
+  .news-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Categories Grid */
+  .categories-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  /* Footer */
+  .footer-content {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* Navbar */
+  .hamburger {
+    display: none;
+  }
+
+  .navbar-menu {
+    display: flex;
+  }
+
+  /* Hide on desktop */
+  .hide-desktop {
+    display: none;
+  }
+
+  /* Show on desktop */
+  .show-desktop {
+    display: block;
+  }
+}
+
+/* ============================================
+   4. LARGE DESKTOP (1440px+)
+   ============================================ */
+
+@media (min-width: 1440px) {
+  .container {
+    max-width: 1320px;
+  }
+
+  .container-lg {
+    max-width: 1400px;
+  }
+
+  /* Articles Grid */
+  .articles-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ============================================
+   5. EXTRA LARGE DESKTOP (1920px+)
+   ============================================ */
+
+@media (min-width: 1920px) {
+  .container {
+    max-width: 1400px;
+  }
+
+  .container-lg {
+    max-width: 1600px;
+  }
+
+  /* Typography */
+  h1 {
+    font-size: 3.5rem;
+  }
+
+  h2 {
+    font-size: 2.75rem;
+  }
+
+  /* Section */
+  .section {
+    padding: var(--spacing-3xl) 0;
+  }
+}
+
+/* ============================================
+   6. PRINT STYLES
+   ============================================ */
+
+@media print {
+  body {
+    background-color: var(--color-white);
+    color: var(--color-text);
+  }
+
+  .navbar,
+  .footer,
+  .back-to-top,
+  .newsletter {
+    display: none;
+  }
+
+  .container {
+    max-width: 100%;
+  }
+
+  a {
+    color: var(--color-primary);
+  }
+
+  img {
+    max-width: 100%;
+  }
+}
+
+/* ============================================
+   7. LANDSCAPE MODE
+   ============================================ */
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero {
+    padding: var(--spacing-xl) 0;
+  }
+
+  .hero-container {
+    gap: var(--spacing-xl);
+  }
+
+  .hero-content h1 {
+    font-size: var(--font-size-2xl);
+  }
+
+  .section {
+    padding: var(--spacing-xl) 0;
+  }
+}
+
+/* ============================================
+   8. HIGH DPI DISPLAYS
+   ============================================ */
+
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  /* Optimize for retina displays */
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* ============================================
+   9. PREFERS REDUCED MOTION
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ============================================
+   10. DARK MODE MEDIA QUERY
+   ============================================ */
+
+@media (prefers-color-scheme: dark) {
+  body {
+    --color-background: var(--color-dark-bg);
+    --color-text: var(--color-dark-text);
+    --color-text-secondary: var(--color-dark-text-secondary);
+    --color-border: var(--color-dark-border);
+  }
+}
+
+/* ============================================
+   11. TOUCH DEVICES
+   ============================================ */
+
+@media (hover: none) and (pointer: coarse) {
+  /* Increase touch target sizes */
+  .btn {
+    padding: var(--spacing-lg) var(--spacing-xl);
+    min-height: 48px;
+  }
+
+  a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  /* Reduce hover effects on touch devices */
+  .card:hover {
+    transform: none;
+  }
+
+  .btn:hover {
+    transform: none;
+  }
+}

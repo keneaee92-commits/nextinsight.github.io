@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hubungi NEXT INSIGHT - Hubungi kami untuk pertanyaan, kerjasama, atau feedback.">
+  <title>Hubungi Kami - NEXT INSIGHT</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+</head>
+<body>
+  <!-- ============================================
+       NAVBAR
+       ============================================ -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="/" class="navbar-logo">
+        <span>📊</span>
+        NEXT INSIGHT
+      </a>
+      
+      <ul class="navbar-menu">
+        <li><a href="/">Home</a></li>
+        <li><a href="/pages/blog.html">Blog</a></li>
+        <li><a href="/#categories">Categories</a></li>
+        <li><a href="/#latest-news">News</a></li>
+        <li><a href="/pages/about.html">About</a></li>
+        <li><a href="/pages/contact.html" class="active">Contact</a></li>
+      </ul>
+      
+      <div class="navbar-actions">
+        <div class="search-box">
+          <span>🔍</span>
+          <input type="text" placeholder="Cari artikel...">
+        </div>
+        <button class="dark-mode-toggle" title="Dark Mode">🌙</button>
+        <button class="btn btn-sm btn-primary">Subscribe</button>
+      </div>
+      
+      <button class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       PAGE HEADER
+       ============================================ -->
+  <section style="padding: var(--spacing-3xl) 0; background: linear-gradient(135deg, var(--color-background) 0%, rgba(37, 99, 235, 0.05) 100%);">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="/">Home</a>
+        <span>/</span>
+        <span>Contact</span>
+      </div>
+      <h1>Hubungi Kami</h1>
+      <p style="font-size: var(--font-size-lg); color: var(--color-text-secondary); max-width: 600px;">
+        Kami ingin mendengar dari Anda. Hubungi kami untuk pertanyaan, saran, kerjasama, atau feedback apapun.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACT CONTENT
+       ============================================ -->
+  <section class="section">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-3xl); margin-bottom: var(--spacing-3xl);">
+        <!-- Contact Form -->
+        <div>
+          <h2 style="margin-bottom: var(--spacing-xl);">Kirim Pesan</h2>
+          <form id="contact-form" onsubmit="handleContactSubmit(event)" class="card" style="padding: var(--spacing-2xl);">
+            <div class="form-group">
+              <label for="name">Nama Lengkap</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="subject">Subjek</label>
+              <input type="text" id="subject" name="subject" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="category">Kategori</label>
+              <select id="category" name="category" required>
+                <option value="">Pilih Kategori</option>
+                <option value="feedback">Feedback</option>
+                <option value="collaboration">Kerjasama</option>
+                <option value="advertising">Iklan</option>
+                <option value="technical">Masalah Teknis</option>
+                <option value="other">Lainnya</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="message">Pesan</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Kirim Pesan</button>
+          </form>
+        </div>
+
+        <!-- Contact Information -->
+        <div>
+          <h2 style="margin-bottom: var(--spacing-xl);">Informasi Kontak</h2>
+          
+          <!-- Email -->
+          <div class="card" style="margin-bottom: var(--spacing-lg);">
+            <div style="display: flex; gap: var(--spacing-lg); align-items: flex-start;">
+              <div style="font-size: 30px;">📧</div>
+              <div>
+                <h4 style="margin-bottom: var(--spacing-sm);">Email</h4>
+                <p style="color: var(--color-text-secondary); margin-bottom: var(--spacing-sm);">Untuk pertanyaan umum</p>
+                <a href="mailto:hello@nextinsight.com" style="color: var(--color-primary); font-weight: 600;">hello@nextinsight.com</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Support -->
+          <div class="card" style="margin-bottom: var(--spacing-lg);">
+            <div style="display: flex; gap: var(--spacing-lg); align-items: flex-start;">
+              <div style="font-size: 30px;">💬</div>
+              <div>
+                <h4 style="margin-bottom: var(--spacing-sm);">Support</h4>
+                <p style="color: var(--color-text-secondary); margin-bottom: var(--spacing-sm);">Untuk masalah teknis</p>
+                <a href="mailto:support@nextinsight.com" style="color: var(--color-primary); font-weight: 600;">support@nextinsight.com</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Business -->
+          <div class="card" style="margin-bottom: var(--spacing-lg);">
+            <div style="display: flex; gap: var(--spacing-lg); align-items: flex-start;">
+              <div style="font-size: 30px;">💼</div>
+              <div>
+                <h4 style="margin-bottom: var(--spacing-sm);">Bisnis</h4>
+                <p style="color: var(--color-text-secondary); margin-bottom: var(--spacing-sm);">Untuk kerjasama dan iklan</p>
+                <a href="mailto:business@nextinsight.com" style="color: var(--color-primary); font-weight: 600;">business@nextinsight.com</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Media -->
+          <div class="card">
+            <h4 style="margin-bottom: var(--spacing-lg);">Ikuti Kami</h4>
+            <div style="display: flex; gap: var(--spacing-md);">
+              <a href="#" class="btn btn-sm btn-outline">Twitter</a>
+              <a href="#" class="btn btn-sm btn-outline">Facebook</a>
+              <a href="#" class="btn btn-sm btn-outline">LinkedIn</a>
+              <a href="#" class="btn btn-sm btn-outline">Instagram</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Section -->
+      <div style="background-color: var(--color-background); border-radius: var(--radius-xl); padding: var(--spacing-2xl); margin-bottom: var(--spacing-3xl);">
+        <h2 style="margin-bottom: var(--spacing-xl);">Pertanyaan yang Sering Diajukan</h2>
+        
+        <div style="display: grid; gap: var(--spacing-lg);">
+          <div>
+            <h4 style="margin-bottom: var(--spacing-md); cursor: pointer;" onclick="toggleFAQ(this)">
+              <span style="margin-right: var(--spacing-sm);">▶</span>
+              Bagaimana cara berlangganan newsletter?
+            </h4>
+            <div style="display: none; color: var(--color-text-secondary); padding-left: var(--spacing-lg);">
+              Anda dapat berlangganan newsletter kami melalui form yang tersedia di halaman utama atau halaman blog. Cukup masukkan email Anda dan klik Subscribe.
+            </div>
+          </div>
+          
+          <div>
+            <h4 style="margin-bottom: var(--spacing-md); cursor: pointer;" onclick="toggleFAQ(this)">
+              <span style="margin-right: var(--spacing-sm);">▶</span>
+              Apakah saya bisa mengirimkan artikel untuk dipublikasikan?
+            </h4>
+            <div style="display: none; color: var(--color-text-secondary); padding-left: var(--spacing-lg);">
+              Ya, kami menerima kontribusi dari penulis independen. Silakan hubungi kami di business@nextinsight.com dengan proposal artikel Anda.
+            </div>
+          </div>
+          
+          <div>
+            <h4 style="margin-bottom: var(--spacing-md); cursor: pointer;" onclick="toggleFAQ(this)">
+              <span style="margin-right: var(--spacing-sm);">▶</span>
+              Bagaimana cara menggunakan konten NEXT INSIGHT?
+            </h4>
+            <div style="display: none; color: var(--color-text-secondary); padding-left: var(--spacing-lg);">
+              Konten kami tersedia untuk penggunaan pribadi dan pendidikan. Untuk penggunaan komersial atau publikasi ulang, silakan hubungi kami terlebih dahulu.
+            </div>
+          </div>
+          
+          <div>
+            <h4 style="margin-bottom: var(--spacing-md); cursor: pointer;" onclick="toggleFAQ(this)">
+              <span style="margin-right: var(--spacing-sm);">▶</span>
+              Berapa lama waktu respons untuk pertanyaan saya?
+            </h4>
+            <div style="display: none; color: var(--color-text-secondary); padding-left: var(--spacing-lg);">
+              Kami berusaha merespons semua pertanyaan dalam waktu 24-48 jam. Untuk pertanyaan mendesak, silakan hubungi kami melalui email support.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Response Time Info -->
+      <div style="background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); color: white; border-radius: var(--radius-xl); padding: var(--spacing-2xl); text-align: center;">
+        <h3 style="margin-bottom: var(--spacing-md); color: white;">⏱️ Waktu Respons</h3>
+        <p style="margin-bottom: var(--spacing-lg);">Kami berkomitmen untuk merespons setiap pesan dalam waktu 24-48 jam kerja. Terima kasih atas kesabaran Anda!</p>
+        <p style="font-size: var(--font-size-sm); opacity: 0.9;">Jam kerja: Senin - Jumat, 09:00 - 17:00 WIB</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>NEXT INSIGHT</h3>
+          <p>Media informasi berkualitas yang membagikan wawasan, analisis, dan informasi dari berbagai bidang secara objektif dan mudah dipahami.</p>
+          <div class="footer-social">
+            <a href="#" title="Twitter">𝕏</a>
+            <a href="#" title="Facebook">f</a>
+            <a href="#" title="LinkedIn">in</a>
+            <a href="#" title="Instagram">📷</a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h3>Navigasi</h3>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/pages/blog.html">Blog</a></li>
+            <li><a href="/pages/about.html">About</a></li>
+            <li><a href="/pages/contact.html">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h3>Kategori</h3>
+          <ul>
+            <li><a href="#">Technology</a></li>
+            <li><a href="#">AI & Machine Learning</a></li>
+            <li><a href="#">Cryptocurrency</a></li>
+            <li><a href="#">Investment</a></li>
+            <li><a href="#">Business</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h3>Legal</h3>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <div class="footer-copyright">
+          © 2026 NEXT INSIGHT. All Rights Reserved.
+        </div>
+        <div style="font-size: 0.875rem; color: rgba(255, 255, 255, 0.7);">
+          Made with ❤️ for knowledge seekers
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" title="Back to Top">↑</button>
+
+  <!-- Scripts -->
+  <script src="/assets/js/main.js"></script>
+  <script src="/assets/js/search.js"></script>
+  
+  <script>
+    function handleContactSubmit(event) {
+      event.preventDefault();
+      
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const subject = document.getElementById('subject').value;
+      const message = document.getElementById('message').value;
+      
+      // Validate
+      if (!name || !email || !subject || !message) {
+        NextInsight.showNotification('Silakan isi semua field yang diperlukan.', 'error');
+        return;
+      }
+      
+      if (!NextInsight.validateEmail(email)) {
+        NextInsight.showNotification('Silakan masukkan email yang valid.', 'error');
+        return;
+      }
+      
+      // Simulate sending
+      NextInsight.showNotification('Pesan Anda telah dikirim! Kami akan merespons dalam 24-48 jam.', 'success');
+      event.target.reset();
+    }
+
+    function toggleFAQ(element) {
+      const answer = element.nextElementSibling;
+      const arrow = element.querySelector('span');
+      
+      if (answer.style.display === 'none') {
+        answer.style.display = 'block';
+        arrow.textContent = '▼';
+      } else {
+        answer.style.display = 'none';
+        arrow.textContent = '▶';
+      }
+    }
+  </script>
+</body>
+</html>

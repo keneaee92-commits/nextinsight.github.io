@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEXT INSIGHT - Media informasi berkualitas tentang teknologi, AI, cryptocurrency, investasi, bisnis, dan berbagai wawasan menarik lainnya.">
+  <meta name="keywords" content="teknologi, AI, cryptocurrency, investasi, bisnis, blog, artikel, berita">
+  <meta name="author" content="NEXT INSIGHT">
+  <meta property="og:title" content="NEXT INSIGHT - Insight Berkualitas untuk Masa Depan yang Lebih Cerdas">
+  <meta property="og:description" content="Temukan artikel, analisis, berita, dan panduan seputar teknologi, AI, crypto, investasi, bisnis, dan berbagai wawasan yang membantu Anda memahami dunia yang terus berkembang.">
+  <meta property="og:type" content="website">
+  
+  <title>NEXT INSIGHT - Insight Berkualitas untuk Masa Depan yang Lebih Cerdas</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75' font-weight='bold' fill='%231E40AF'>N</text></svg>">
+</head>
+<body>
+  <!-- ============================================
+       NAVBAR
+       ============================================ -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="/" class="navbar-logo">
+        <span>📊</span>
+        NEXT INSIGHT
+      </a>
+      
+      <ul class="navbar-menu">
+        <li><a href="/" class="active">Home</a></li>
+        <li><a href="/pages/blog.html">Blog</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#latest-news">News</a></li>
+        <li><a href="/pages/about.html">About</a></li>
+        <li><a href="/pages/contact.html">Contact</a></li>
+      </ul>
+      
+      <div class="navbar-actions">
+        <div class="search-box">
+          <span>🔍</span>
+          <input type="text" placeholder="Cari artikel...">
+        </div>
+        <button class="dark-mode-toggle" title="Dark Mode">🌙</button>
+        <button class="btn btn-sm btn-primary">Subscribe</button>
+      </div>
+      
+      <button class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       HERO SECTION
+       ============================================ -->
+  <section class="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <h1>Insight Berkualitas untuk Masa Depan yang Lebih Cerdas</h1>
+        <p>Temukan artikel, analisis, berita, dan panduan seputar teknologi, AI, crypto, investasi, bisnis, dan berbagai wawasan yang membantu Anda memahami dunia yang terus berkembang.</p>
+        <div class="hero-buttons">
+          <a href="#featured-articles" class="btn btn-primary">
+            <span>📚</span> Explore Articles
+          </a>
+          <a href="#latest-news" class="btn btn-outline">
+            <span>📰</span> Latest News
+          </a>
+        </div>
+      </div>
+      
+      <div class="hero-image-container">
+        <svg class="hero-image" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#1E40AF;stop-opacity:0.1" />
+              <stop offset="100%" style="stop-color:#38BDF8;stop-opacity:0.2" />
+            </linearGradient>
+          </defs>
+          
+          <!-- Background circle -->
+          <circle cx="200" cy="200" r="180" fill="url(#grad1)" stroke="#38BDF8" stroke-width="2" opacity="0.3"/>
+          
+          <!-- Floating elements -->
+          <circle cx="150" cy="120" r="30" fill="#1E40AF" opacity="0.8"/>
+          <circle cx="280" cy="160" r="25" fill="#2563EB" opacity="0.6"/>
+          <circle cx="200" cy="280" r="35" fill="#38BDF8" opacity="0.5"/>
+          
+          <!-- Icons/symbols -->
+          <g transform="translate(150, 120)">
+            <text x="0" y="10" font-size="20" text-anchor="middle" fill="white">💡</text>
+          </g>
+          <g transform="translate(280, 160)">
+            <text x="0" y="8" font-size="16" text-anchor="middle" fill="white">🚀</text>
+          </g>
+          <g transform="translate(200, 280)">
+            <text x="0" y="12" font-size="22" text-anchor="middle" fill="white">🌐</text>
+          </g>
+          
+          <!-- Connecting lines -->
+          <line x1="150" y1="120" x2="280" y2="160" stroke="#38BDF8" stroke-width="1" opacity="0.3"/>
+          <line x1="280" y1="160" x2="200" y2="280" stroke="#38BDF8" stroke-width="1" opacity="0.3"/>
+          <line x1="200" y1="280" x2="150" y2="120" stroke="#38BDF8" stroke-width="1" opacity="0.3"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FEATURED ARTICLES SECTION
+       ============================================ -->
+  <section class="featured-articles section" id="featured-articles">
+    <div class="container">
+      <div class="section-header">
+        <h2>Artikel Unggulan</h2>
+        <p>Koleksi artikel terbaik kami yang memberikan insight mendalam tentang topik-topik penting</p>
+      </div>
+      
+      <div class="articles-grid">
+        <!-- Article Card 1 -->
+        <article class="article-card">
+          <div class="article-thumbnail" style="background: linear-gradient(135deg, #1E40AF, #2563EB);">
+            <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 60px;">🤖</div>
+          </div>
+          <div class="article-body">
+            <span class="badge badge-primary">Artificial Intelligence</span>
+            <h3 class="article-title">Artificial Intelligence: Masa Depan Teknologi</h3>
+            <p class="article-excerpt">Eksplorasi mendalam tentang AI, machine learning, dan dampaknya terhadap masa depan industri global.</p>
+            <div class="article-meta">
+              <div class="article-date">📅 1 Jul 2026</div>
+              <a href="/pages/article.html?id=1" class="btn btn-sm btn-primary">Read More</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article Card 2 -->
+        <article class="article-card">
+          <div class="article-thumbnail" style="background: linear-gradient(135deg, #2563EB, #38BDF8);">
+            <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 60px;">₿</div>
+          </div>
+          <div class="article-body">
+            <span class="badge badge-secondary">Cryptocurrency</span>
+            <h3 class="article-title">Cryptocurrency: Revolusi Keuangan Digital</h3>
+            <p class="article-excerpt">Memahami cryptocurrency, blockchain technology, dan bagaimana teknologi ini mengubah sistem keuangan.</p>
+            <div class="article-meta">
+              <div class="article-date">📅 28 Jun 2026</div>
+              <a href="/pages/article.html?id=2" class="btn btn-sm btn-primary">Read More</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article Card 3 -->
+        <article class="article-card">
+          <div class="article-thumbnail" style="background: linear-gradient(135deg, #38BDF8, #06B6D4);">
+            <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 60px;">💰</div>
+          </div>
+          <div class="article-body">
+            <span class="badge" style="background-color: #10b981;">Investment</span>
+            <h3 class="article-title">Investasi Cerdas di Era Digital</h3>
+            <p class="article-excerpt">Strategi investasi untuk pemula dan investor berpengalaman di pasar modern yang dinamis.</p>
+            <div class="article-meta">
+              <div class="article-date">📅 25 Jun 2026</div>
+              <a href="/pages/article.html?id=3" class="btn btn-sm btn-primary">Read More</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article Card 4 -->
+        <article class="article-card">
+          <div class="article-thumbnail" style="background: linear-gradient(135deg, #06B6D4, #0891B2);">
+            <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 60px;">🧠</div>
+          </div>
+          <div class="article-body">
+            <span class="badge" style="background-color: #f59e0b;">Psychology</span>
+            <h3 class="article-title">Psikologi Konsumen: Memahami Perilaku Pembeli</h3>
+            <p class="article-excerpt">Insight tentang psikologi di balik keputusan pembelian dan perilaku konsumen modern.</p>
+            <div class="article-meta">
+              <div class="article-date">📅 22 Jun 2026</div>
+              <a href="/pages/article.html?id=4" class="btn btn-sm btn-primary">Read More</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article Card 5 -->
+        <article class="article-card">
+          <div class="article-thumbnail" style="background: linear-gradient(135deg, #0891B2, #0e7490);">
+            <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 60px;">📚</div>
+          </div>
+          <div class="article-body">
+            <span class="badge" style="background-color: #8b5cf6;">Philosophy</span>
+            <h3 class="article-title">Filsafat Modern: Pertanyaan Eksistensial</h3>
+            <p class="article-excerpt">Menjelajahi pertanyaan filosofis dan pemikiran kontemporer di era digital.</p>
+            <div class="article-meta">
+              <div class="article-date">📅 20 Jun 2026</div>
+              <a href="/pages/article.html?id=5" class="btn btn-sm btn-primary">Read More</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article Card 6 -->
+        <article class="article-card">
+          <div class="article-thumbnail" style="background: linear-gradient(135deg, #0e7490, #164e63);">
+            <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 60px;">🔬</div>
+          </div>
+          <div class="article-body">
+            <span class="badge" style="background-color: #ec4899;">Science</span>
+            <h3 class="article-title">Sains Terkini: Penemuan Revolusioner</h3>
+            <p class="article-excerpt">Update terbaru tentang penemuan ilmiah dan penelitian yang mengubah pemahaman kita tentang dunia.</p>
+            <div class="article-meta">
+              <div class="article-date">📅 18 Jun 2026</div>
+              <a href="/pages/article.html?id=6" class="btn btn-sm btn-primary">Read More</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CATEGORIES SECTION
+       ============================================ -->
+  <section class="section" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <h2>Jelajahi Kategori</h2>
+        <p>Temukan artikel berdasarkan topik yang Anda minati</p>
+      </div>
+      
+      <div class="categories-grid">
+        <a href="#" class="category-card" style="background: linear-gradient(135deg, #1E40AF, #2563EB);">
+          <span class="category-icon">💻</span>
+          <span class="category-name">Technology</span>
+        </a>
+        
+        <a href="#" class="category-card" style="background: linear-gradient(135deg, #2563EB, #38BDF8);">
+          <span class="category-icon">🤖</span>
+          <span class="category-name">AI</span>
+        </a>
+        
+        <a href="#" class="category-card" style="background: linear-gradient(135deg, #38BDF8, #06B6D4);">
+          <span class="category-icon">₿</span>
+          <span class="category-name">Crypto</span>
+        </a>
+        
+        <a href="#" class="category-card" style="background: linear-gradient(135deg, #06B6D4, #0891B2);">
+          <span class="category-icon">💼</span>
+          <span class="category-name">Business</span>
+        </a>
+        
+        <a href="#" class="category-card" style="background: linear-gradient(135deg, #0891B2, #0e7490);">
+          <span class="category-icon">💰</span>
+          <span class="category-name">Finance</span>
+        </a>
+        
+        <a href="#" class="category-card" style="background: linear-gradient(135deg, #0e7490, #164e63);">
+          <span class="category-icon">📈</span>
+          <span class="category-name">Investment</span>
+        </a>
+        
+        <a href="#" class="category-card" style="background: linear-gradient(135deg, #164e63, #1e3a8a);">
+          <span class="category-icon">🔬</span>
+          <span class="category-name">Science</span>
+        </a>
+        
+        <a href="#" class="category-card" style="background: linear-gradient(135deg, #1e3a8a, #1e40af);">
+          <span class="category-icon">📜</span>
+          <span class="category-name">History</span>
+        </a>
+        
+        <a href="#" class="category-card" style="background: linear-gradient(135deg, #1e40af, #1f2937);">
+          <span class="category-icon">🧠</span>
+          <span class="category-name">Psychology</span>
+        </a>
+        
+        <a href="#" class="category-card" style="background: linear-gradient(135deg, #1f2937, #111827);">
+          <span class="category-icon">📚</span>
+          <span class="category-name">Philosophy</span>
+        </a>
+        
+        <a href="#" class="category-card" style="background: linear-gradient(135deg, #111827, #374151);">
+          <span class="category-icon">💻</span>
+          <span class="category-name">Programming</span>
+        </a>
+        
+        <a href="#" class="category-card" style="background: linear-gradient(135deg, #374151, #6B7280);">
+          <span class="category-icon">🎓</span>
+          <span class="category-name">Tutorial</span>
+        </a>
+        
+        <a href="#" class="category-card" style="background: linear-gradient(135deg, #6B7280, #9CA3AF);">
+          <span class="category-icon">💬</span>
+          <span class="category-name">Opinion</span>
+        </a>
+        
+        <a href="#" class="category-card" style="background: linear-gradient(135deg, #9CA3AF, #D1D5DB);">
+          <span class="category-icon">🌍</span>
+          <span class="category-name">World News</span>
+        </a>
+        
+        <a href="#" class="category-card" style="background: linear-gradient(135deg, #D1D5DB, #E5E7EB);">
+          <span class="category-icon">✨</span>
+          <span class="category-name">Lifestyle</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       LATEST NEWS SECTION
+       ============================================ -->
+  <section class="latest-news section" id="latest-news">
+    <div class="container">
+      <div class="section-header">
+        <h2>Berita Terbaru</h2>
+        <p>Update terkini dari dunia teknologi, bisnis, dan investasi</p>
+      </div>
+      
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="news-image" style="background: linear-gradient(135deg, #1E40AF, #2563EB); display: flex; align-items: center; justify-content: center; font-size: 50px;">🚀</div>
+          <div class="news-content">
+            <span class="badge badge-primary">Technology</span>
+            <h3 class="news-title">Startup AI Terbaru Mendapat Pendanaan Miliaran</h3>
+            <p class="news-excerpt">Perusahaan AI terkemuka mengumumkan putaran pendanaan Series C senilai $500 juta...</p>
+          </div>
+        </article>
+        
+        <article class="news-card">
+          <div class="news-image" style="background: linear-gradient(135deg, #2563EB, #38BDF8); display: flex; align-items: center; justify-content: center; font-size: 50px;">📊</div>
+          <div class="news-content">
+            <span class="badge badge-secondary">Finance</span>
+            <h3 class="news-title">Pasar Crypto Mencatat Rekor Tertinggi</h3>
+            <p class="news-excerpt">Bitcoin dan Ethereum mengalami kenaikan signifikan setelah pengumuman regulasi positif...</p>
+          </div>
+        </article>
+        
+        <article class="news-card">
+          <div class="news-image" style="background: linear-gradient(135deg, #38BDF8, #06B6D4); display: flex; align-items: center; justify-content: center; font-size: 50px;">🏢</div>
+          <div class="news-content">
+            <span class="badge" style="background-color: #10b981;">Business</span>
+            <h3 class="news-title">Merger Besar-besaran di Industri Tech</h3>
+            <p class="news-excerpt">Dua perusahaan teknologi terbesar mengumumkan merger strategis senilai triliunan rupiah...</p>
+          </div>
+        </article>
+        
+        <article class="news-card">
+          <div class="news-image" style="background: linear-gradient(135deg, #06B6D4, #0891B2); display: flex; align-items: center; justify-content: center; font-size: 50px;">🔐</div>
+          <div class="news-content">
+            <span class="badge" style="background-color: #f59e0b;">Security</span>
+            <h3 class="news-title">Keamanan Cyber: Tren Ancaman Tahun 2026</h3>
+            <p class="news-excerpt">Laporan keamanan siber terbaru mengidentifikasi ancaman emerging yang perlu diwaspadai...</p>
+          </div>
+        </article>
+        
+        <article class="news-card">
+          <div class="news-image" style="background: linear-gradient(135deg, #0891B2, #0e7490); display: flex; align-items: center; justify-content: center; font-size: 50px;">🌐</div>
+          <div class="news-content">
+            <span class="badge" style="background-color: #8b5cf6;">Innovation</span>
+            <h3 class="news-title">Web3 dan Metaverse: Masa Depan Internet</h3>
+            <p class="news-excerpt">Eksplorasi mendalam tentang bagaimana Web3 dan metaverse akan mengubah cara kita berinteraksi...</p>
+          </div>
+        </article>
+        
+        <article class="news-card">
+          <div class="news-image" style="background: linear-gradient(135deg, #0e7490, #164e63); display: flex; align-items: center; justify-content: center; font-size: 50px;">🤝</div>
+          <div class="news-content">
+            <span class="badge" style="background-color: #ec4899;">Partnership</span>
+            <h3 class="news-title">Kolaborasi Global untuk Inovasi Berkelanjutan</h3>
+            <p class="news-excerpt">Perusahaan global bergabung untuk mengembangkan solusi teknologi yang berkelanjutan...</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       NEWSLETTER SECTION
+       ============================================ -->
+  <section class="section">
+    <div class="container">
+      <div class="newsletter">
+        <div class="newsletter-container">
+          <h2>Dapatkan Artikel Terbaru</h2>
+          <p>Berlangganan newsletter kami dan terima update artikel terbaru langsung ke email Anda setiap minggu.</p>
+          <form class="newsletter-form" onsubmit="handleNewsletterSubmit(event)">
+            <input type="email" placeholder="Masukkan email Anda..." required>
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>NEXT INSIGHT</h3>
+          <p>Media informasi berkualitas yang membagikan wawasan, analisis, dan informasi dari berbagai bidang secara objektif dan mudah dipahami.</p>
+          <div class="footer-social">
+            <a href="#" title="Twitter">𝕏</a>
+            <a href="#" title="Facebook">f</a>
+            <a href="#" title="LinkedIn">in</a>
+            <a href="#" title="Instagram">📷</a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h3>Navigasi</h3>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/pages/blog.html">Blog</a></li>
+            <li><a href="/pages/about.html">About</a></li>
+            <li><a href="/pages/contact.html">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h3>Kategori</h3>
+          <ul>
+            <li><a href="#">Technology</a></li>
+            <li><a href="#">AI & Machine Learning</a></li>
+            <li><a href="#">Cryptocurrency</a></li>
+            <li><a href="#">Investment</a></li>
+            <li><a href="#">Business</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h3>Legal</h3>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <div class="footer-copyright">
+          © 2026 NEXT INSIGHT. All Rights Reserved.
+        </div>
+        <div style="font-size: 0.875rem; color: rgba(255, 255, 255, 0.7);">
+          Made with ❤️ for knowledge seekers
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================
+       BACK TO TOP BUTTON
+       ============================================ -->
+  <button class="back-to-top" title="Back to Top">↑</button>
+
+  <!-- Scripts -->
+  <script src="/assets/js/main.js"></script>
+  <script src="/assets/js/search.js"></script>
+  
+  <script>
+    // Newsletter form handler
+    function handleNewsletterSubmit(event) {
+      event.preventDefault();
+      const email = event.target.querySelector('input[type="email"]').value;
+      
+      // Validate email
+      if (NextInsight.validateEmail(email)) {
+        NextInsight.showNotification('Terima kasih! Anda telah berlangganan newsletter kami.', 'success');
+        event.target.reset();
+      } else {
+        NextInsight.showNotification('Silakan masukkan email yang valid.', 'error');
+      }
+    }
+  </script>
+</body>
+</html>

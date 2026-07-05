@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blog NEXT INSIGHT - Koleksi lengkap artikel tentang teknologi, AI, cryptocurrency, investasi, dan berbagai topik menarik lainnya.">
+  <meta name="keywords" content="blog, artikel, teknologi, AI, cryptocurrency, investasi">
+  <title>Blog - NEXT INSIGHT</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+</head>
+<body>
+  <!-- ============================================
+       NAVBAR
+       ============================================ -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="/" class="navbar-logo">
+        <span>📊</span>
+        NEXT INSIGHT
+      </a>
+      
+      <ul class="navbar-menu">
+        <li><a href="/">Home</a></li>
+        <li><a href="/pages/blog.html" class="active">Blog</a></li>
+        <li><a href="/#categories">Categories</a></li>
+        <li><a href="/#latest-news">News</a></li>
+        <li><a href="/pages/about.html">About</a></li>
+        <li><a href="/pages/contact.html">Contact</a></li>
+      </ul>
+      
+      <div class="navbar-actions">
+        <div class="search-box">
+          <span>🔍</span>
+          <input type="text" placeholder="Cari artikel...">
+        </div>
+        <button class="dark-mode-toggle" title="Dark Mode">🌙</button>
+        <button class="btn btn-sm btn-primary">Subscribe</button>
+      </div>
+      
+      <button class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       PAGE HEADER
+       ============================================ -->
+  <section style="padding: var(--spacing-3xl) 0; background: linear-gradient(135deg, var(--color-background) 0%, rgba(37, 99, 235, 0.05) 100%);">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="/">Home</a>
+        <span>/</span>
+        <span>Blog</span>
+      </div>
+      <h1>Blog NEXT INSIGHT</h1>
+      <p style="font-size: var(--font-size-lg); color: var(--color-text-secondary); max-width: 600px;">
+        Jelajahi koleksi lengkap artikel, analisis, dan wawasan tentang teknologi, bisnis, investasi, dan berbagai topik menarik lainnya.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================
+       BLOG CONTENT
+       ============================================ -->
+  <section class="section">
+    <div class="container-lg">
+      <div style="display: grid; grid-template-columns: 1fr 300px; gap: var(--spacing-2xl);">
+        <!-- Main Content -->
+        <div>
+          <!-- Filter Section -->
+          <div style="display: flex; gap: var(--spacing-md); margin-bottom: var(--spacing-2xl); flex-wrap: wrap;">
+            <button class="btn btn-sm btn-primary" onclick="filterArticles('all')">Semua</button>
+            <button class="btn btn-sm btn-outline" onclick="filterArticles('technology')">Technology</button>
+            <button class="btn btn-sm btn-outline" onclick="filterArticles('ai')">AI</button>
+            <button class="btn btn-sm btn-outline" onclick="filterArticles('crypto')">Crypto</button>
+            <button class="btn btn-sm btn-outline" onclick="filterArticles('business')">Business</button>
+          </div>
+
+          <!-- Articles List -->
+          <div id="articles-container" style="display: grid; gap: var(--spacing-xl);">
+            <!-- Article Item 1 -->
+            <article class="card" style="display: grid; grid-template-columns: 200px 1fr; gap: var(--spacing-lg); align-items: start;">
+              <div style="width: 200px; height: 150px; background: linear-gradient(135deg, #1E40AF, #2563EB); border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; font-size: 40px;">🤖</div>
+              <div>
+                <div style="display: flex; gap: var(--spacing-md); align-items: center; margin-bottom: var(--spacing-md);">
+                  <span class="badge badge-primary">Artificial Intelligence</span>
+                  <span style="font-size: var(--font-size-sm); color: var(--color-text-secondary);">📅 1 Jul 2026</span>
+                </div>
+                <h3 class="article-title">Artificial Intelligence: Masa Depan Teknologi</h3>
+                <p style="color: var(--color-text-secondary); margin-bottom: var(--spacing-lg);">Eksplorasi mendalam tentang AI, machine learning, dan dampaknya terhadap masa depan industri global. Kami membahas tren terbaru, aplikasi praktis, dan tantangan yang dihadapi dalam pengembangan AI.</p>
+                <div style="display: flex; gap: var(--spacing-lg); align-items: center;">
+                  <span style="font-size: var(--font-size-sm); color: var(--color-text-secondary);">✍️ John Doe</span>
+                  <span style="font-size: var(--font-size-sm); color: var(--color-text-secondary);">⏱️ 8 min read</span>
+                  <a href="/pages/article.html?id=1" class="btn btn-sm btn-primary">Read More</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Article Item 2 -->
+            <article class="card" style="display: grid; grid-template-columns: 200px 1fr; gap: var(--spacing-lg); align-items: start;">
+              <div style="width: 200px; height: 150px; background: linear-gradient(135deg, #2563EB, #38BDF8); border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; font-size: 40px;">₿</div>
+              <div>
+                <div style="display: flex; gap: var(--spacing-md); align-items: center; margin-bottom: var(--spacing-md);">
+                  <span class="badge badge-secondary">Cryptocurrency</span>
+                  <span style="font-size: var(--font-size-sm); color: var(--color-text-secondary);">📅 28 Jun 2026</span>
+                </div>
+                <h3 class="article-title">Cryptocurrency: Revolusi Keuangan Digital</h3>
+                <p style="color: var(--color-text-secondary); margin-bottom: var(--spacing-lg);">Memahami cryptocurrency, blockchain technology, dan bagaimana teknologi ini mengubah sistem keuangan global. Panduan lengkap untuk pemula hingga investor berpengalaman.</p>
+                <div style="display: flex; gap: var(--spacing-lg); align-items: center;">
+                  <span style="font-size: var(--font-size-sm); color: var(--color-text-secondary);">✍️ Jane Smith</span>
+                  <span style="font-size: var(--font-size-sm); color: var(--color-text-secondary);">⏱️ 10 min read</span>
+                  <a href="/pages/article.html?id=2" class="btn btn-sm btn-primary">Read More</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Article Item 3 -->
+            <article class="card" style="display: grid; grid-template-columns: 200px 1fr; gap: var(--spacing-lg); align-items: start;">
+              <div style="width: 200px; height: 150px; background: linear-gradient(135deg, #38BDF8, #06B6D4); border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; font-size: 40px;">💰</div>
+              <div>
+                <div style="display: flex; gap: var(--spacing-md); align-items: center; margin-bottom: var(--spacing-md);">
+                  <span class="badge" style="background-color: #10b981;">Investment</span>
+                  <span style="font-size: var(--font-size-sm); color: var(--color-text-secondary);">📅 25 Jun 2026</span>
+                </div>
+                <h3 class="article-title">Investasi Cerdas di Era Digital</h3>
+                <p style="color: var(--color-text-secondary); margin-bottom: var(--spacing-lg);">Strategi investasi untuk pemula dan investor berpengalaman di pasar modern yang dinamis. Pelajari diversifikasi portfolio, manajemen risiko, dan cara memulai investasi Anda.</p>
+                <div style="display: flex; gap: var(--spacing-lg); align-items: center;">
+                  <span style="font-size: var(--font-size-sm); color: var(--color-text-secondary);">✍️ Mike Johnson</span>
+                  <span style="font-size: var(--font-size-sm); color: var(--color-text-secondary);">⏱️ 7 min read</span>
+                  <a href="/pages/article.html?id=3" class="btn btn-sm btn-primary">Read More</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Article Item 4 -->
+            <article class="card" style="display: grid; grid-template-columns: 200px 1fr; gap: var(--spacing-lg); align-items: start;">
+              <div style="width: 200px; height: 150px; background: linear-gradient(135deg, #06B6D4, #0891B2); border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; font-size: 40px;">🧠</div>
+              <div>
+                <div style="display: flex; gap: var(--spacing-md); align-items: center; margin-bottom: var(--spacing-md);">
+                  <span class="badge" style="background-color: #f59e0b;">Psychology</span>
+                  <span style="font-size: var(--font-size-sm); color: var(--color-text-secondary);">📅 22 Jun 2026</span>
+                </div>
+                <h3 class="article-title">Psikologi Konsumen: Memahami Perilaku Pembeli</h3>
+                <p style="color: var(--color-text-secondary); margin-bottom: var(--spacing-lg);">Insight tentang psikologi di balik keputusan pembelian dan perilaku konsumen modern. Bagaimana brand dapat memanfaatkan pemahaman psikologi untuk meningkatkan engagement.</p>
+                <div style="display: flex; gap: var(--spacing-lg); align-items: center;">
+                  <span style="font-size: var(--font-size-sm); color: var(--color-text-secondary);">✍️ Sarah Williams</span>
+                  <span style="font-size: var(--font-size-sm); color: var(--color-text-secondary);">⏱️ 6 min read</span>
+                  <a href="/pages/article.html?id=4" class="btn btn-sm btn-primary">Read More</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Pagination -->
+          <div class="pagination" style="margin-top: var(--spacing-3xl);">
+            <span class="active">1</span>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <a href="#">→</a>
+          </div>
+        </div>
+
+        <!-- Sidebar -->
+        <aside style="display: flex; flex-direction: column; gap: var(--spacing-2xl);">
+          <!-- Recent Articles Widget -->
+          <div class="card">
+            <h3 style="margin-bottom: var(--spacing-lg);">📌 Artikel Terbaru</h3>
+            <div style="display: flex; flex-direction: column; gap: var(--spacing-lg);">
+              <a href="#" style="text-decoration: none; color: var(--color-text);">
+                <div style="font-weight: 600; margin-bottom: var(--spacing-xs); font-size: var(--font-size-sm);">Artificial Intelligence: Masa Depan</div>
+                <div style="font-size: var(--font-size-xs); color: var(--color-text-secondary);">1 Jul 2026</div>
+              </a>
+              <hr style="border: none; border-top: 1px solid var(--color-border);">
+              <a href="#" style="text-decoration: none; color: var(--color-text);">
+                <div style="font-weight: 600; margin-bottom: var(--spacing-xs); font-size: var(--font-size-sm);">Cryptocurrency: Revolusi Keuangan</div>
+                <div style="font-size: var(--font-size-xs); color: var(--color-text-secondary);">28 Jun 2026</div>
+              </a>
+              <hr style="border: none; border-top: 1px solid var(--color-border);">
+              <a href="#" style="text-decoration: none; color: var(--color-text);">
+                <div style="font-weight: 600; margin-bottom: var(--spacing-xs); font-size: var(--font-size-sm);">Investasi Cerdas di Era Digital</div>
+                <div style="font-size: var(--font-size-xs); color: var(--color-text-secondary);">25 Jun 2026</div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Categories Widget -->
+          <div class="card">
+            <h3 style="margin-bottom: var(--spacing-lg);">🏷️ Kategori</h3>
+            <div style="display: flex; flex-direction: column; gap: var(--spacing-md);">
+              <a href="#" style="display: flex; justify-content: space-between; align-items: center; text-decoration: none; color: var(--color-primary); padding: var(--spacing-sm) 0; border-bottom: 1px solid var(--color-border);">
+                <span>Technology</span>
+                <span style="background-color: var(--color-primary); color: white; border-radius: 50%; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; font-size: var(--font-size-xs);">12</span>
+              </a>
+              <a href="#" style="display: flex; justify-content: space-between; align-items: center; text-decoration: none; color: var(--color-primary); padding: var(--spacing-sm) 0; border-bottom: 1px solid var(--color-border);">
+                <span>AI</span>
+                <span style="background-color: var(--color-primary); color: white; border-radius: 50%; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; font-size: var(--font-size-xs);">8</span>
+              </a>
+              <a href="#" style="display: flex; justify-content: space-between; align-items: center; text-decoration: none; color: var(--color-primary); padding: var(--spacing-sm) 0; border-bottom: 1px solid var(--color-border);">
+                <span>Cryptocurrency</span>
+                <span style="background-color: var(--color-primary); color: white; border-radius: 50%; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; font-size: var(--font-size-xs);">6</span>
+              </a>
+              <a href="#" style="display: flex; justify-content: space-between; align-items: center; text-decoration: none; color: var(--color-primary); padding: var(--spacing-sm) 0;">
+                <span>Business</span>
+                <span style="background-color: var(--color-primary); color: white; border-radius: 50%; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; font-size: var(--font-size-xs);">9</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Newsletter Widget -->
+          <div class="card" style="background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); color: white; border: none;">
+            <h3 style="margin-bottom: var(--spacing-md); color: white;">📬 Newsletter</h3>
+            <p style="font-size: var(--font-size-sm); margin-bottom: var(--spacing-lg); color: rgba(255, 255, 255, 0.9);">Dapatkan artikel terbaru langsung ke email Anda.</p>
+            <form onsubmit="handleNewsletterSubmit(event)">
+              <input type="email" placeholder="Email Anda..." required style="margin-bottom: var(--spacing-md); width: 100%; padding: var(--spacing-md); border: none; border-radius: var(--radius-lg); background-color: rgba(255, 255, 255, 0.2); color: white;">
+              <button type="submit" class="btn btn-sm" style="background-color: white; color: var(--color-primary); width: 100%;">Subscribe</button>
+            </form>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>NEXT INSIGHT</h3>
+          <p>Media informasi berkualitas yang membagikan wawasan, analisis, dan informasi dari berbagai bidang secara objektif dan mudah dipahami.</p>
+          <div class="footer-social">
+            <a href="#" title="Twitter">𝕏</a>
+            <a href="#" title="Facebook">f</a>
+            <a href="#" title="LinkedIn">in</a>
+            <a href="#" title="Instagram">📷</a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h3>Navigasi</h3>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/pages/blog.html">Blog</a></li>
+            <li><a href="/pages/about.html">About</a></li>
+            <li><a href="/pages/contact.html">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h3>Kategori</h3>
+          <ul>
+            <li><a href="#">Technology</a></li>
+            <li><a href="#">AI & Machine Learning</a></li>
+            <li><a href="#">Cryptocurrency</a></li>
+            <li><a href="#">Investment</a></li>
+            <li><a href="#">Business</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h3>Legal</h3>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <div class="footer-copyright">
+          © 2026 NEXT INSIGHT. All Rights Reserved.
+        </div>
+        <div style="font-size: 0.875rem; color: rgba(255, 255, 255, 0.7);">
+          Made with ❤️ for knowledge seekers
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" title="Back to Top">↑</button>
+
+  <!-- Scripts -->
+  <script src="/assets/js/main.js"></script>
+  <script src="/assets/js/search.js"></script>
+  
+  <script>
+    function filterArticles(category) {
+      console.log('Filter by category:', category);
+      // Implementation untuk filter kategori
+    }
+
+    function handleNewsletterSubmit(event) {
+      event.preventDefault();
+      const email = event.target.querySelector('input[type="email"]').value;
+      
+      if (NextInsight.validateEmail(email)) {
+        NextInsight.showNotification('Terima kasih! Anda telah berlangganan newsletter kami.', 'success');
+        event.target.reset();
+      } else {
+        NextInsight.showNotification('Silakan masukkan email yang valid.', 'error');
+      }
+    }
+  </script>
+</body>
+</html>
